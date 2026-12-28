@@ -1,9 +1,9 @@
 {
-  "name": "Deniz Aydın",
+  "name": "Devtux",
   "bio": "Product designer and weekend photographer. I write about design systems and share what I learn along the way.",
-  "avatar": "/images/link-bio/shared/avatar.svg",
+  "avatar": "/images/linkbio/shared/p2-2.webp",
   "verified": true,
-  "location": "Istanbul",
+  "location": "Izmir",
   "action": {
     "label": "Book a design review",
     "url": "https://cal.com"
