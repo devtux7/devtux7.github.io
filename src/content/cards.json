@@ -5,6 +5,10 @@
     },
     {
       "url": "https://medium.com/feed/@gokhansengun"
+    },
+    {
+      "type": "latest",
+      "url": "https://www.chip.com.tr/rss"
     }
   ]
 }
