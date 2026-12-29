@@ -1,26 +1,11 @@
 {
   "items": [
     {
-      "url": "https://x.com/devtux7"
+      "type": "latest",
+      "url": "https://serkanyolun.com/writing.xml"
     },
     {
-      "url": "https://www.instagram.com/adem"
-    },
-    {
-      "url": "https://github.com/devtux7"
-    },
-    {
-      "url": "https://gitlab.com/devtux7"
-    },
-    {
-      "url": "https://open.spotify.com/track/2pc1hu3tfc90Ito191MM9J?si=3d702e43868942c8"
-    },
-    {
-      "url": "https://music.youtube.com/watch?v=L2qyIpiw3tQ&si=CFBH1YMBJu8sDx6H&drli=1"
-    },
-    {
-      "type": "map",
-      "text": "https://maps.app.goo.gl/H9NTs5XbSVo9Te466"
+      "url": "https://serkanyolun.com/writing.xml"
     }
   ]
 }
