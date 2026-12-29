@@ -1,58 +1,26 @@
 {
   "items": [
     {
-      "url": "https://x.com/github",
-      "size": "2x1"
+      "url": "https://open.spotify.com/track/14xSndBPmB5bsYmKbwkhnB"
     },
     {
-      "url": "https://www.linkedin.com/company/github",
-      "size": "2x1"
+      "url": "https://t.me/ubuntu"
     },
     {
-      "url": "https://instagram.com/instagram"
+      "url": "https://github.com/devtux7/"
     },
     {
-      "url": "https://www.youtube.com/@GitHub"
+      "url": "https://gitlab.com/devtux7"
     },
     {
-      "url": "https://astro.build",
-      "title": "My portfolio",
-      "text": "Selected work from the last five years",
-      "size": "4x2"
+      "url": "https://www.instagram.com/ubuntu"
     },
     {
-      "url": "https://www.youtube.com/watch?v=3oTseMO_-yI",
-      "tab": "Videos"
+      "url": "https://x.com/devtux7"
     },
     {
-      "title": "Open for projects",
-      "text": "Taking on two new clients in January. Design systems, product UI and brand refreshes."
-    },
-    {
-      "type": "latest",
-      "url": "https://www.youtube.com/@GitHub",
-      "title": "Latest video",
-      "size": "2x2",
-      "tab": "Videos"
-    },
-    {
-      "title": "Listen & visit"
-    },
-    {
-      "url": "https://open.spotify.com/track/14xSndBPmB5bsYmKbwkhnB?si=a82b9866096143e1"
-    },
-    {
-      "url": "https://github.com/github",
-      "title": "Open source",
-      "type": "link",
-      "size": "2x2"
-    },
-    {
-      "url": "hello@example.com"
-    },
-    {
-      "type": "map",
-      "text": "https://maps.app.goo.gl/gQzpWVshhgMRH4bx9"
+      "url": "https://frekans7.com/",
+      "image": "/images/linkbio/shared/p2-2.webp"
     }
   ]
 }
