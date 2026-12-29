@@ -1,8 +1,10 @@
 {
   "items": [
     {
-      "type": "latest",
       "url": "https://www.chip.com.tr/rss"
+    },
+    {
+      "url": "https://medium.com/feed/@gokhansengun"
     }
   ]
 }
