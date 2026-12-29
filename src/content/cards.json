@@ -1,24 +1,24 @@
 {
   "items": [
     {
-      "url": "https://instagram.com/instagram"
+      "url": "https://x.com/github",
+      "size": "2x1"
     },
     {
       "url": "https://www.linkedin.com/company/github",
       "size": "2x1"
     },
     {
-      "url": "https://x.com/github",
-      "size": "2x1"
+      "url": "https://instagram.com/instagram"
+    },
+    {
+      "url": "https://www.youtube.com/@GitHub"
     },
     {
       "url": "https://astro.build",
       "title": "My portfolio",
       "text": "Selected work from the last five years",
       "size": "4x2"
-    },
-    {
-      "url": "https://www.youtube.com/@GitHub"
     },
     {
       "url": "https://www.youtube.com/watch?v=3oTseMO_-yI",
