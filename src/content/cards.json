@@ -1,18 +1,15 @@
 {
   "items": [
     {
-      "url": "https://x.com/github",
-      "size": "2x1"
+      "url": "https://instagram.com/instagram"
     },
     {
       "url": "https://www.linkedin.com/company/github",
       "size": "2x1"
     },
     {
-      "url": "https://instagram.com/instagram"
-    },
-    {
-      "url": "https://www.youtube.com/@GitHub"
+      "url": "https://x.com/github",
+      "size": "2x1"
     },
     {
       "url": "https://astro.build",
@@ -21,8 +18,15 @@
       "size": "4x2"
     },
     {
+      "url": "https://www.youtube.com/@GitHub"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=3oTseMO_-yI",
       "tab": "Videos"
+    },
+    {
+      "title": "Open for projects",
+      "text": "Taking on two new clients in January. Design systems, product UI and brand refreshes."
     },
     {
       "type": "latest",
@@ -30,10 +34,6 @@
       "title": "Latest video",
       "size": "2x2",
       "tab": "Videos"
-    },
-    {
-      "title": "Open for projects",
-      "text": "Taking on two new clients in January. Design systems, product UI and brand refreshes."
     },
     {
       "title": "Listen & visit"
