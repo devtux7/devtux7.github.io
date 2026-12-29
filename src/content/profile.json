@@ -1,5 +1,5 @@
 {
-  "name": "Devtux",
+  "name": "Devtux Revira Alexendra",
   "bio": "Product designer and weekend photographer. I write about design systems and share what I learn along the way.",
   "avatar": "/images/linkbio/shared/p2-2.webp",
   "verified": true,
@@ -9,7 +9,7 @@
     "url": "https://cal.com"
   },
   "theme": {
-    "mode": "auto",
+    "mode": "light",
     "accent": "#1d9bf0",
     "pattern": "dots"
   }

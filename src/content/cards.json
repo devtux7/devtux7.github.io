@@ -1,3 +1,26 @@
 {
-  "items": []
+  "items": [
+    {
+      "url": "https://x.com/devtux7"
+    },
+    {
+      "url": "https://www.instagram.com/adem"
+    },
+    {
+      "url": "https://github.com/devtux7"
+    },
+    {
+      "url": "https://gitlab.com/devtux7"
+    },
+    {
+      "url": "https://open.spotify.com/track/14xSndBPmB5bsYmKbwkhnB"
+    },
+    {
+      "url": "https://music.youtube.com/watch?v=u-e_jSY3IFI&si=lSCBwdTXUngIqmB5&drli=1"
+    },
+    {
+      "type": "map",
+      "text": "https://maps.app.goo.gl/H9NTs5XbSVo9Te466"
+    }
+  ]
 }
