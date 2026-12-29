@@ -1,36 +1,3 @@
 {
-  "items": [
-    {
-      "url": "https://t.me/ubuntu"
-    },
-    {
-      "url": "https://github.com/devtux7/"
-    },
-    {
-      "url": "https://gitlab.com/devtux7"
-    },
-    {
-      "url": "https://open.spotify.com/track/14xSndBPmB5bsYmKbwkhnB"
-    },
-    {
-      "url": "https://www.instagram.com/ubuntu"
-    },
-    {
-      "url": "https://x.com/devtux7"
-    },
-    {
-      "url": "https://frekans7.com/",
-      "image": "/images/linkbio/shared/p2-2.webp"
-    },
-    {
-      "url": "https://mastodon.social/@frekans7"
-    },
-    {
-      "url": "https://music.youtube.com/watch?v=RoX4TUVh0v4&list=RDCLAK5uy_kKlrieyjRMawRNWejYDgUiWUr6OSoCp-4"
-    },
-    {
-      "url": "https://wa.me/505",
-      "title": "@devtux7"
-    }
-  ]
+  "items": []
 }
